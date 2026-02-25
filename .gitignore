@@ -9,4 +9,5 @@ wheels/
 # Virtual environments
 .venv
 bak
+#超过100MB文件，github上传不了，在此过滤
 data/fashion-mnist_train.csv
